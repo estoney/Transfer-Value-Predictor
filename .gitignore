@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data (scraped; rebuild with build_transfer_dataset.py)
+*.csv
+fbref_*.html
