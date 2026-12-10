@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scipy
+statsmodels
+jupyter
+curl_cffi
+beautifulsoup4
+lxml
+rapidfuzz
+unidecode
